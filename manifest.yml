@@ -1,0 +1,13 @@
+# Flipper Apps Catalog manifest (prepared, not yet submitted).
+# Before submitting: add real qFlipper screenshots under screenshots/
+# and update commit_sha to the release commit.
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/Savedal/detective-zero.git
+    commit_sha: REPLACE_WITH_RELEASE_COMMIT_SHA
+short_description: Procedural text detective game
+description: "@README.md"
+changelog: "@CHANGELOG.md"
+screenshots:
+  - screenshots/ss0.png
