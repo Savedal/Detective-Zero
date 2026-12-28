@@ -5,7 +5,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/Savedal/Detective-Zero.git
-    commit_sha: a4a5b3a791915a1a1d7d3976c669f5099f399439
+    commit_sha: 6857be1e5d146b40a08bad6d416d8a9659437cd4
 short_description: Procedural text detective game
 description: "@README.md"
 changelog: "@CHANGELOG.md"
